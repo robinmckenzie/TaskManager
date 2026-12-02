@@ -2,6 +2,7 @@
 
 ## Workflow and scope
 
+- Codex and ChatGPT: before doing anything else in a new thread, read `C:/dev/project-starters/CHATGPT.md` and follow it. Read it from disk each time; do not rely on a remembered copy. If you cannot read it, say so before continuing.
 - Work against a ticket: an issue in the project's GitHub repository, held only there. Outside GitHub, refer to it by the project's prefix and its number, such as `TM #8`, and read `TM8` and `TM 8` the same way.
 - TaskManager's tickets were files under `tickets/` until 2026-10-11. An ID from before then is an old ID: write it as old, such as "old TM-6", which is now `TM #16`. Each old ID is the issue numbered ten higher, and that issue's title records it. If a reference could mean an old ID or a GitHub number, ask Robin which is meant. Leave branches, commits and text that already use an old ID as they are.
 - Changes limited to project process or housekeeping files (such as `AGENTS.md`, `FUTURE_CONSIDERATIONS.md`, or `.gitignore`) do not need a ticket when explicitly requested, provided they do not change application behaviour, setup, dependencies, or tool permissions. Explain the reason in the commit or PR.
